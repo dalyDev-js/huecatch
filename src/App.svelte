@@ -297,6 +297,6 @@
   </section>
 </main>
 
-<footer>Day 4 of Everyday App · Svelte 5, Vite, Web Workers, OKLCH</footer>
+<footer>built by <a href="https://eldaly.me" target="_blank" rel="noopener">eldaly.me</a></footer>
 
 {#if toast}<div class="toast" role="status">{toast}</div>{/if}
